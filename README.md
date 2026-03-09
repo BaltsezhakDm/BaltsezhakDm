@@ -1,16 +1,26 @@
-## Hi there 👋
+# Привет, я Бальцежак Дмитрий
 
-<!--
-**BaltsezhakDm/BaltsezhakDm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer / Python Backend Engineer
 
-Here are some ideas to get you started:
+Разрабатываю backend-сервисы и интеграции на Python. 
+Основной стек: FastAPI, PostgreSQL, Redis, Docker, CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## О себе
+
+- 3+ года коммерческой разработки
+- Проектирование backend-сервисов с нуля
+- REST API, интеграции, фоновые задачи, авторизация, кэширование
+- Опыт в e-commerce, внутренних системах и API-интеграциях
+
+## Технологии
+
+**Backend:** Python, FastAPI, Django, SQLAlchemy, Alembic  
+**Databases:** PostgreSQL, Redis  
+**Async / Jobs:** asyncio, Celery, RabbitMQ  
+**Infra:** Docker, Docker Compose, Nginx, GitLab CI/CD, Linux  
+**Other:** S3, CloudPayments, Prometheus, Grafana, Loki
+
+## Контакты
+
+- Email: baltsezhakd@gmail.com
+- Telegram: https://t.me/baltsezhakD
